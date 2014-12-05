@@ -1,0 +1,6 @@
+SCOPE is a cooperative effort of the U.S. government's statistical agencies to coordinate and collaborate.
+SCOPE = Statistical Community of Practice and Engagement.
+
+This data-dictionary project is offering proposals for the data dictionaries to characterize the data sets made available by the statistical agencies.
+
+Our first, 1.0 list of metadata (schema) variables to characterize fields in data sets is uploaded as a Word document: [https://github.com/USG-SCOPE/data-dictionary/blob/a34abaa8a90f65d05ca5d6576b53748921deb546/SCOPE%20-%20Metadata%20Scheme%20for%20Data%20Dictionaries%20-%20final.docx?raw=true SCOPE - Metadata Scheme for Data Dictionaries - final.docx] or a similar version can be read in the browser [https://github.com/USG-SCOPE/data-dictionary/blob/gh-pages/Metadata-Scheme-for-Data-Dictionaries.md here].
