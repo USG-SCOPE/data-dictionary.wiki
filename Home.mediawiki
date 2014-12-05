@@ -7,8 +7,10 @@ Our first, 1.0 list of metadata (schema) variables to characterize fields in dat
 
 Federal staff who would like more information, please contact Peter Meyer (BLS) or log into Statipedia and search for SCOPE and Metadata.
 
-Possible next steps:
+Next steps:
 * Gather comments on this draft
 * Continue to make example metadata for data sets
 * Define the [[datatypes]] in this document
-* learn to create the JSON files that represent data sets
+* Learn to create the JSON files that represent data sets, eventually with programs doing the work
+* Learn [[How to use github for SCOPE]]
+
