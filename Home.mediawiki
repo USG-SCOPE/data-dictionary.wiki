@@ -8,6 +8,7 @@ Our first, 1.0 list of metadata (schema) variables to characterize fields in dat
 Federal staff who would like more information, please contact Peter Meyer (BLS) or log into Statipedia and search for SCOPE and Metadata.
 
 Next steps:
+* integrate with Project Open Data's 1.1 schema for catalogs: [https://project-open-data.cio.gov/v1.1/schema/], [https://project-open-data.cio.gov/v1.1/metadata-resources/]
 * Gather comments on this draft
 * Continue to make example metadata for data sets
 * Define the [[datatypes]] in this document
