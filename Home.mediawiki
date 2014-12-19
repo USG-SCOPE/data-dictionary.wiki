@@ -20,4 +20,4 @@ Team requests at Dec 19 2014 meeting:
 * put the SCOPE banner on the wiki page
 * what other things could be on an organization page besides projects?
 * could there be wiki pages on an organization's page?
-
+* Next meeting Fri Jan 16, 2015 at 9am
