@@ -23,3 +23,5 @@ Team requests at Dec 19 2014 meeting:
 * Next meeting Fri Jan 16, 2015 at 9am
 
 Gray Brooks has asked us to review the Project Open Data specs, harmonize them where possible, and then ask for consideration of our proposals about data dictionary in the Project Open Data issues database:   https://github.com/project-open-data/project-open-data.github.io/issues
+
+A likely area for this group to work on is the format of data returned by Web API requests:  dates (which are known to come back in different formats per Mark Elbert), location data which can be in latitude and longitude, category systems aka code sets.  We may make recommendations.
