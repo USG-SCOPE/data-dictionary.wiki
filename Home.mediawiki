@@ -21,3 +21,5 @@ Team requests at Dec 19 2014 meeting:
 * what other things could be on an organization page besides projects?
 * could there be wiki pages on an organization's page?
 * Next meeting Fri Jan 16, 2015 at 9am
+
+Gray Brooks has asked us to review the Project Open Data specs, harmonize them where possible, and then ask for consideration of our proposals about data dictionary in the Project Open Data issues database:   https://github.com/project-open-data/project-open-data.github.io/issues
