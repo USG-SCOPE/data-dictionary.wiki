@@ -8,19 +8,15 @@ Our first, 1.0 list of metadata (schema) variables to characterize fields in dat
 Federal staff who would like more information, please contact Peter Meyer (BLS) or log into Statipedia and search for SCOPE and Metadata.
 
 Next steps:
+* adapt pyjstat to bring in "units" and "extensions"
+* speed up pyjstat's downloads for large data (per jmvg)
+* adapt pyjstat to meet 2.0 JSON-stat spec
 * integrate with Project Open Data's 1.1 schema for catalogs: [https://project-open-data.cio.gov/v1.1/schema/], [https://project-open-data.cio.gov/v1.1/metadata-resources/]
 * Gather comments on this draft
 * Continue to make example metadata for data sets
 * Define the [[datatypes]] in this document
 * Learn to create the JSON files that represent data sets, eventually with programs doing the work
 * Learn [[How to use github for SCOPE]]
-
-Team requests at Dec 19 2014 meeting:
-* understand the organization page
-* put the SCOPE banner on the wiki page
-* what other things could be on an organization page besides projects?
-* could there be wiki pages on an organization's page?
-* Next meeting Fri Jan 16, 2015 at 9am
 
 Gray Brooks has asked us to review the Project Open Data specs, harmonize them where possible, and then ask for consideration of our proposals about data dictionary in the Project Open Data issues database:   https://github.com/project-open-data/project-open-data.github.io/issues
 
