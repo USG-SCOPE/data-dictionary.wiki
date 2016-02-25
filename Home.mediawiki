@@ -8,9 +8,10 @@ Our first, 1.0 list of metadata (schema) variables to characterize fields in dat
 Federal staff who would like more information, please contact Peter Meyer (BLS) or log into Statipedia and search for SCOPE and Metadata.
 
 Next steps:
-* adapt pyjstat to bring in "units" and "extensions"
+* adapt pyjstat to bring in "units" and "extensions" -- consider where to store that info based on issues discussed at https://github.com/pydata/pandas/issues/2485
 * speed up pyjstat's downloads for large data (per jmvg)
 * adapt pyjstat to meet 2.0 JSON-stat spec
+* choose license here, following up the issue and https://blog.creativecommons.org/2014/05/09/white-house-supports-cc0-for-federal-government-datasets/
 * integrate with Project Open Data's 1.1 schema for catalogs: [https://project-open-data.cio.gov/v1.1/schema/], [https://project-open-data.cio.gov/v1.1/metadata-resources/]
 * Gather comments on this draft
 * Continue to make example metadata for data sets
