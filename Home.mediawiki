@@ -8,8 +8,8 @@ Our first, 1.0 list of metadata (schema) variables to characterize fields in dat
 Federal staff who would like more information, please contact Peter Meyer (BLS) or log into Statipedia and search for SCOPE and Metadata.
 
 Next steps:
-* adapt pyjstat to bring in "units" and "extensions" -- consider where to store that info based on issues discussed at https://github.com/pydata/pandas/issues/2485
-* speed up pyjstat's downloads for large data (per jmvg)
+* adapt pyjstat to bring in "units" and "extensions" -- consider where to store that info based on issues discussed at https://github.com/pydata/pandas/issues/2485  (done)
+* speed up pyjstat's downloads for large data (per jmvg) (jmvg did it; not yet integrated into all versions)
 * adapt pyjstat to meet 2.0 JSON-stat spec
 * choose license here, following up the issue and https://blog.creativecommons.org/2014/05/09/white-house-supports-cc0-for-federal-government-datasets/
 * integrate with Project Open Data's 1.1 schema for catalogs: [https://project-open-data.cio.gov/v1.1/schema/], [https://project-open-data.cio.gov/v1.1/metadata-resources/]
@@ -21,4 +21,8 @@ Next steps:
 
 Gray Brooks has asked us to review the Project Open Data specs, harmonize them where possible, and then ask for consideration of our proposals about data dictionary in the Project Open Data issues database:   https://github.com/project-open-data/project-open-data.github.io/issues
 
-A likely area for this group to work on is the format of data returned by Web API requests:  dates (which are known to come back in different formats per Mark Elbert), location data which can be in latitude and longitude, category systems aka code sets.  We may make recommendations.
+A likely area for this group to work on is the format of data returned by Web API requests:  dates (which are known to come back in different formats per Mark Elbert), location data which can be in latitude and longitude, category systems aka code sets.
+
+We plan to make recommendations to the SCOPE managers at the end of the summer of 2016.
+
+Related materials:  [[JSON-analyzer and pyjstat links]]
