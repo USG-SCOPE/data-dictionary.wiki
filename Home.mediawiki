@@ -26,3 +26,5 @@ A likely area for this group to work on is the format of data returned by Web AP
 We plan to make recommendations to the SCOPE managers at the end of the summer of 2016.
 
 Related materials:  [[JSON analyzer and supporting library links]]
+
+Note on datatypes 'interval' and 'ratio' -- this language comes from the research of S.S. Stevens (1959).  It is known in the field of metrology.  A reference to Stevens' work would clarify https://github.com/USG-SCOPE/data-dictionary/blob/gh-pages/Metadata-Scheme-for-Data-Dictionaries.md
