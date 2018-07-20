@@ -21,10 +21,8 @@ Next steps:
 
 Gray Brooks has asked us to review the Project Open Data specs, harmonize them where possible, and then ask for consideration of our proposals about data dictionary in the Project Open Data issues database:   https://github.com/project-open-data/project-open-data.github.io/issues
 
-A likely area for this group to work on is the format of data returned by Web API requests:  dates (which are known to come back in different formats per Mark Elbert), location data which can be in latitude and longitude, category systems aka code sets.
-
-We plan to make recommendations to the SCOPE managers at the end of the summer of 2016.
+This group may work on the format of data returned by Web API requests:  dates (which are known to come back in different formats per Mark Elbert), location data which can be in latitude and longitude, category systems aka code sets.
 
 Related materials:  [[JSON analyzer and supporting library links]]
 
-Note on datatypes 'interval' and 'ratio' -- this language comes from the research of S.S. Stevens (1959).  It is known in the field of metrology.  A reference to Stevens' work would clarify https://github.com/USG-SCOPE/data-dictionary/blob/gh-pages/Metadata-Scheme-for-Data-Dictionaries.md
+Regarding datatypes 'interval' and 'ratio' -- these language comes from the research of S.S. Stevens (1959).  It is known in the field of metrology.  A reference to Stevens' work would clarify [https://github.com/USG-SCOPE/data-dictionary/blob/gh-pages/Metadata-Scheme-for-Data-Dictionaries.md this document].  Re Stevens see: [http://econterms.net/innovation/images/c/cc/S.S._Stevens_1946_On_the_theory_of_scales_of_measurement.pdf On the theory of scales of measurement], the main 1946 paper laying these terms out, and [https://en.wikipedia.org/wiki/Stanley_Smith_Stevens his bio on Wikipedia].
